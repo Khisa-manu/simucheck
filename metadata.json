@@ -1,0 +1,6 @@
+{
+  "name": "SimuCheck KE",
+  "description": "Know the phone before you pay. A PaperGlow smartphone inspection, hardware diagnostic, and Kenya CA IMEI verification tool.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

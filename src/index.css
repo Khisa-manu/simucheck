@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-pg-pink: #ec4385;
+  --color-pg-pink-dark: #d13071;
+  --color-pg-pink-soft: #fdf1f6;
+  --color-pg-navy: #303b4b;
+  --color-pg-navy-muted: #5b6778;
+  --color-pg-bg: #f7f7fa;
+  --color-pg-lavender: #f4f1fa;
+  --color-pg-yellow: #fef9e7;
+  --color-pg-border: #e6e8f0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f7f7fa;
+    color: #303b4b;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark {
+    background-color: #0f141b;
+    color: #edf1f7;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
